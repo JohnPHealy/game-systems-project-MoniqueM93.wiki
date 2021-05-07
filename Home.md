@@ -19,6 +19,8 @@ A lot of coding went into the game to pull off its mechanics of mask throwing an
 ### User Tests
 Playtests were conducted on the game and feedback was taken into heavy consideration when creating the final game. In face to face playtesting one reviewer stated that the very start of the first level was very overwhelming, you had to act fast before even understanding what you had to do. As a result of this, the number of virus particles seen at the very beginning of the first level was taken away and all the player had to face was the sick colleague. Some tester also noted that it was difficult to avoid the virus, this was another reason way the virus at the beginning of the game was removed, so the player had a change to get use to the controls without major health decrease. Another user stated that the found it difficult to navigate the map because they were unsure about when they were taking damage. For this reason, is was added in for the user to have sigh in frustration when they take damage. Very quickly, the sound became overwhelming, so the coding was changed for the player to only sign when contact is made with the virus as the virus would be the most likely source of damage.
 
+**Game is Available at: [https://gamesbymon.itch.io/episcape](https://gamesbymon.itch.io/episcape)**
+
 ### Audio Sources
 Sneezing A1 Sound Effect. Fesliyan Studios. Available at [https://www.fesliyanstudios.com/royalty-free-sound-effects-download/people-sneezing-191](https://www.fesliyanstudios.com/royalty-free-sound-effects-download/people-sneezing-191)
 
